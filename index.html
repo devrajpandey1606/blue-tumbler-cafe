@@ -307,6 +307,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   body.has-order footer { padding-bottom: 104px; }
 }
 @media (max-width: 400px) { .bar { gap: 8px 12px; } .brand { font-size: 1.35rem; } .bar .status { font-size: .85rem; gap: 7px; } .pair { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 345px) { .bar .status { display: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .pick, .knobs.on, .head, .near .head { transition: none; } .near .steps, body.ordering #menu { animation: none; } #panel:not([hidden]) { animation: none; } }
 </style>
 </head>
