@@ -1,5 +1,11 @@
 # Blue Tumbler Cafe
 
+## [Open the website](https://devrajpandey1606.github.io/blue-tumbler-cafe/)
+
+[![The cafe counter with a coffee machine and a tea machine](photos/machines-small.jpg)](https://devrajpandey1606.github.io/blue-tumbler-cafe/)
+
+Pour your own drink, order it for pickup or book a table. This is a demo: the cafe is made up, and orders are saved only in your own browser.
+
 | File | What it does |
 | --- | --- |
 | `menu.js` | Menu, prices, cups, sizes, ingredients, descriptions, opening hours and social links. Edit this one. |
