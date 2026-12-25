@@ -1,0 +1,4 @@
+# Customer orders and bookings hold names and phone numbers
+server/data/
+.env
+node_modules/
