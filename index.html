@@ -84,7 +84,7 @@ header { position: sticky; top: 0; z-index: 10; background: var(--night); color:
 .seg { display: flex; padding: 4px; border-radius: 14px; background: #0c2128; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .28); }
 .seg button { min-height: 44px; padding: 0 14px; border-radius: 10px; color: #fff; font-weight: 700; white-space: nowrap; }
 .seg button[aria-pressed="true"] { background: var(--copper); color: #1d0d05; }
-@media (max-width: 620px), (max-height: 560px) { .long { display: none; } .brief { display: inline; } }
+@media (max-width: 620px), (max-height: 560px) { .long, .full { display: none; } .brief { display: inline; } }
 /* The machine's own buttons: labels laid onto the metal in the photo */
 .knobs { position: absolute; inset: 0; pointer-events: none; opacity: 0; visibility: hidden; }
 .knobs.on { opacity: 1; visibility: visible; transition: opacity .3s .85s; }
@@ -104,6 +104,7 @@ h1 { max-width: 15ch; font-size: clamp(2.1rem, 4.6vw, 4.2rem); line-height: 1; }
 #hint { max-width: 38ch; margin-top: 10px; font-size: 1.1rem; color: #dbe7eb; }
 /* Upright tablets: the words stay above the lamp's light */
 @media (min-width: 621px) and (orientation: portrait) { h1, #hint { max-width: none; } #hint .long { display: none; } }
+@media (max-width: 620px) and (orientation: portrait) { h1 { max-width: none; font-size: min(6.6vw, 2.6rem) !important; white-space: nowrap; } #hint { margin-top: 6px; } }
 /* What you made */
 .ticket { position: absolute; right: 0; bottom: calc(100% + 32px); width: 236px; display: grid; gap: 10px; padding: 12px; border-radius: 18px; background: #fff; color: var(--ink); box-shadow: 0 24px 50px -20px rgb(0 0 0 / .8); }
 .ticket[hidden], .ticket [hidden], dialog [hidden] { display: none; }
@@ -327,7 +328,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <canvas id="glass" aria-hidden="true"></canvas>
     <div class="wrap"><div class="head">
       <h1>Pour your own, we&rsquo;ll make it</h1>
-      <p id="hint">Click a machine to step up to it, choose your cup and press its buttons to pour.<span class="long"> The lamps work too.</span></p>
+      <p id="hint"><span class="full">Click a machine to step up to it, choose your cup and press its buttons to pour.</span><span class="brief">Tap a machine to pour a drink.</span><span class="long"> The lamps work too.</span></p>
       <div class="signs"><button id="go-coffee" type="button">Coffee<span class="long"> machine</span></button><button id="go-tea" type="button">Tea<span class="long"> machine</span></button></div>
     </div></div>
     <div class="steps" id="steps">
